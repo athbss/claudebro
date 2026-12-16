@@ -1,0 +1,40 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Claude Bro — cold-brew glass with a spark. Design: Claude · Credit: Amit Trabelsi -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512">
+      <stop offset="0" stop-color="#1a1230"/>
+      <stop offset="1" stop-color="#3a1d3f"/>
+    </linearGradient>
+    <linearGradient id="brew" x1="256" y1="210" x2="256" y2="420">
+      <stop offset="0" stop-color="#c98a4b"/>
+      <stop offset="0.45" stop-color="#8a5a2e"/>
+      <stop offset="1" stop-color="#4a2c14"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="256" y1="120" x2="256" y2="430">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+
+  <!-- glass -->
+  <path d="M166 128 h180 a10 10 0 0 1 10 10.6 l-17 268 a26 26 0 0 1 -26 24.4 h-114 a26 26 0 0 1 -26 -24.4 l-17 -268 a10 10 0 0 1 10 -10.6 z"
+        fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.55" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- cold brew -->
+  <path d="M175 232 h162 l-11.5 174 a16 16 0 0 1 -16 15 h-107 a16 16 0 0 1 -16 -15 z" fill="url(#brew)"/>
+
+  <!-- ice cubes -->
+  <g fill="#ffffff" fill-opacity="0.28" stroke="#ffffff" stroke-opacity="0.5" stroke-width="6">
+    <rect x="200" y="252" width="52" height="52" rx="12" transform="rotate(-12 226 278)"/>
+    <rect x="262" y="292" width="48" height="48" rx="12" transform="rotate(9 286 316)"/>
+  </g>
+
+  <!-- straw -->
+  <rect x="296" y="76" width="26" height="196" rx="13" transform="rotate(14 309 174)" fill="#e8735a"/>
+
+  <!-- spark -->
+  <path d="M120 96 l12 34 34 12 -34 12 -12 34 -12 -34 -34 -12 34 -12 z" fill="#f5c26b"/>
+  <path d="M404 350 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8 z" fill="#f5c26b" opacity="0.8"/>
+</svg>

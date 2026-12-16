@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Cold-brew brand mapped onto shadcn tokens — LIGHT theme: near-white with a
+     whisper of turquoise, deep brand green for text and primary actions. */
+  :root {
+    --background: 168 40% 98%;
+    --foreground: 165 50% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 165 50% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 165 50% 12%;
+
+    --primary: 165 100% 9%; /* #002D23 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 174 42% 91%;
+    --secondary-foreground: 165 60% 14%;
+
+    --muted: 168 30% 94%;
+    --muted-foreground: 168 14% 40%;
+
+    --accent: 174 44% 88%;
+    --accent-foreground: 165 60% 14%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 168 24% 88%;
+    --input: 168 24% 84%;
+    --ring: 176 44% 45%;
+
+    --radius: 0.9rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    /* Barely-there ambient tint — soft, not a decorative gradient. */
+    background-image:
+      radial-gradient(70rem 44rem at 88% -12%, rgba(100, 195, 190, 0.14), transparent 62%),
+      radial-gradient(52rem 40rem at -5% 8%, rgba(208, 237, 235, 0.35), transparent 58%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3 {
+    @apply font-heading tracking-tight;
+  }
+
+  ::selection {
+    background: rgba(100, 195, 190, 0.32);
+  }
+}
+
+@layer utilities {
+  /* Frosted white cards for the light theme. */
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(0, 45, 35, 0.08);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 1px 2px rgba(0, 45, 35, 0.04), 0 12px 30px -18px rgba(0, 45, 35, 0.18);
+  }
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(0, 45, 35, 0.1);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    box-shadow: 0 2px 6px rgba(0, 45, 35, 0.05), 0 24px 60px -28px rgba(0, 45, 35, 0.28);
+  }
+}
